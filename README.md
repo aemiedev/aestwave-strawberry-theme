@@ -14,4 +14,4 @@ A sweet strawberry milk theme for VS Code, in **Dark** and **Light**. Strawberry
 
 ---
 
-Made by Amelita Dela Torre · Also try **Aestwave Lo-fi**, **Aestwave Ube** and **Aestwave Aurora**
+Made by Amelita Dela Torre · Also try  **Aestwave Ube**
