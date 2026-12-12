@@ -1,0 +1,42 @@
+{
+  "name": "aestwave-strawberry-theme",
+  "displayName": "Aestwave Strawberry Milk Theme",
+  "description": "A sweet strawberry milk VS Code theme in dark and light — strawberry pink, leafy green, vanilla cream and milk-carton blue.",
+  "version": "0.0.1",
+  "publisher": "AmelitaDelaTorre",
+   "url": "https://github.com/aemiedev/aestwave-ube-theme",
+  "icon": "images/icon.png",
+  "author": {
+    "name": "Amelita Dela Torre"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "theme",
+    "strawberry",
+    "strawberry milk",
+    "pink",
+    "pastel",
+    "cute",
+    "cozy",
+    "dark theme",
+    "light theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aestwave Strawberry Milk Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/strawberry-dark-color-theme.json"
+      },
+      {
+        "label": "Aestwave Strawberry Milk Light",
+        "uiTheme": "vs",
+        "path": "./themes/strawberry-light-color-theme.json"
+      }
+    ]
+  },
+  "pricing": "Free"
+}
